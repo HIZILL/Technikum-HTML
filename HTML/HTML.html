@@ -1,0 +1,724 @@
+
+
+<blockquate></blockquote> - cytat
+<blockquote cite="źródło cytatu"></blockquote> -cytat
+
+<pre></pre> - mniejszy tekst
+<strong></strong> - pogrubiony tekst
+<b></b> - pogrubiony tekst
+<small></small> - pomniejszony tekst
+<i></i> - tekst pochylony w prawo
+<sup></sup> - indeks górny
+<sub></sub> - indeks dolny
+<ins></ins> - podkreślony tekst
+<del></del> - przekreslony tekst
+<mark></mark> - tło tekstu
+
+
+
+
+
+
+
+JS w HTML dawanie użytkownikowi zmieną której musi przydzielić wartość i później ją zmieniamy
+<!DOCTYPE html>
+<html>
+<head>
+<body>
+<script>
+let wiek=prompt("podaj wiek");
+let kasa=parseInt(prompt("podaj kase"));
+document.write(wiek);
+document.write (parseInt(kasa)+2);
+// document.write(typeof(wiek)) dzięki funkcji typeof() możemy uzyskać jaki mamy rodzaj zmiennej
+// Jak użytkownik wpisze w kasa 44 to wyskoczy 46
+// gdyby miałaby to być ułamek dziesiętny to zamiast parseInt jest parseFloat.
+// parseInt lub parseFloat usiwiadami programowi czy ma doczynienia z ułamkiem czy liczbą całkowitą mozna użyć tego do deklaracji zmiennej !!!
+</script>
+<body>
+</head>
+</html>
+
+
+
+
+
+
+JS w HTML dwie zmienne wyświetlane
+<!DOCTYPE html>
+<html>
+<head>
+<body>
+<script>
+let zmienna=5;
+let x=++zmienna;
+document.write(x+" "+zmienna);
+</script>
+<body>
+</head>
+</html>
+
+
+
+
+Hiperłacza
+<!DOCTYPE html>
+<html>
+  <head> </head>
+  <body>
+    <a href="ściezka do pliku lub adres URL"> opis </a><!-- hiperłacze-->
+    <ul>
+      <li>
+        <a href="hiperłacze względne lub bezwzgledne ">opis cosia</a> <!--hiperłacza + lista-->
+        <a href="hiperłacze względne lub bezwzgledne"><img src="nazwa lub ścieżka"></a> <!--hiperłacze + lista + zdjecie-->
+      </li>
+    </ul>
+    <!-- moze byc uporządkowana lub nieuporzadkowana jak chcesz-->
+  </body>
+  <!--
+        Bezwzględne adresy url
+        <a href="https://zsti.gliwice.pl"> opis </a>
+
+        względne adres url
+        <a href="/images/szkoła.jpg"> opis </a>
+    -->
+</html>
+
+
+
+
+
+
+Przewijanie strony
+<!DOCTYPE html>
+<html>
+  <body>
+    <H1 id="top"> kostka rubika</H1>
+    <a href="#top">Przewiń do kostki rubika</a> <!--Bez zdjecia-->
+    <a href="#top"><img src="">Przewiń do kostki rubika</a>
+  </body>
+</html>
+
+Mail w HTML
+<!DOCTYPE html>
+<html>
+    <body>
+        <a href="mailto:jakub.nocon@vp.pl">Napisz do mnie</a>
+    </body>
+</html>
+
+
+
+
+
+
+Strona w html nie musi mieć heada lub body jeżeli jest prosta np:
+<!DOCTYPE html>
+<html>
+  bdsvcghds vhgcvahgdc
+</html>
+
+
+
+
+
+
+
+Rodzaje ccionki
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p> Hello </p>
+<h1> Hello </h1>
+<h2> Hello </h2>
+<h3> Hello </h3>
+<h4> Hello </h4>
+<h5> Hello </h5>
+<h6> Hello </h6>
+</body>
+</html>
+<!--Nie ma to znaczenia czy "h" i "p" będzie duże czy małe !!!-->
+
+
+
+
+
+
+
+Jedno pod drugim
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<h7> Hello</h7><br/>
+<h8> Hello</h8>
+</body>
+</html>
+<!--Zamiast "h8" można wpisać "h7". <br> lub <br/> pasują oby dwa.-->
+
+
+
+
+
+
+
+Dodawanie zdjęć
+<!DOCTYPE html>
+<html>
+<head>
+img src="nazwa zdięcia.typ pliku/jego ścieżka" alt="To co przedstawia to zdjęcie"
+(używa się tego gdyby się nie pojawiło)
+</head>
+<body>
+</body>
+</html>
+<!--Zdjęcia mogą być w headzie lub body !!!-->
+
+
+
+
+
+
+
+Dodawanie tytułu
+<!DOCTYPE html>
+<html>
+<head>
+<title> tytuł jaki chcesz tu wpisz </title>
+</head>
+<body>
+</body>
+</html>
+
+
+
+
+
+
+
+Keywords
+<!DOCTYPE html>
+<html>
+<head>
+<meta name= "keywords" content="Słowa kluczowe"/>
+</head>
+<body>
+</body>
+</html>
+
+
+
+
+
+
+Opis strony
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="discription" content="Opis strony"/>
+</head>
+<body>
+</body>
+</html>
+
+
+
+
+
+
+
+Podpis autora
+<!DOCTYPE html>
+<html>
+<head>
+<meta name= "author" content="Imie i nazwisko"/>
+</head>
+<body>
+</body>
+</html>
+
+
+
+
+
+
+
+Polskie znaki
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UFT-8"/>
+</head>
+<body>
+</body>
+</html>
+
+
+
+
+
+
+
+Polecenia lub nie
+<!DOCTYPE html>
+<html>
+<head>
+<meta name= "robots" content=" all lub index lub noindex lub follow lub nofollow "/>
+</head>
+<body>
+</body>
+</html>
+<!--all -- to index i follow
+index -- to informowanie przeglądarki ,żeby wyświetlała naszą stronę.
+noindex -- to informowanie przeglądarki ,żeby nie wyświetlała naszej strony. (Nie będzie jej w prubie wyszukania jej po nazwie lub słowie które miałoby ją pokazać w proponowanych np: kiedy jeszcze nie jest gotowa).
+follow -- boty googla mogą podwyższać statystyki danej strony.
+nofollow -- przeciwieństwo follow. Zwykli użytkownicy nadal mogą wejść na poszczególne linki.-->
+
+
+
+
+
+
+
+
+
+
+Lista
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+             ul.a{
+                list-style-type: square;
+            }
+            ul.b{
+                list-style-type: circle;
+            }
+        </style>
+    </head>
+    <body>
+        <ol>
+            <li>Coś
+
+                <ol><li>Coś</li>
+                    <ul class="a">
+                        <li>Coś</li>
+                        <li>Coś</li>
+                    </ul>
+                <li>Coś</li>
+               </ol>
+
+
+
+
+               <li>Coś
+                   <ul class="b">
+                       <li>Coś</li>
+                       <li>Coś</li>
+                   </ul>
+
+               </li>
+
+
+
+               <li>Coś</li>
+
+
+            </li>
+
+        </ol>
+
+
+
+
+    </body>
+    <!-- dzięki funkcji <script> możemy dodawać właściwość poszczególnych list.Listy piszemy w body. Robi się ją z góry w dół.
+każda nazwa listy musi zawierać <li>Coś</li> a to co ja definiuje czyli czy będzie należała do uporządkowanej listy czy nie to <ol><li>Coś</li></ol> - uporządkowana lub
+<ul><li>Coś</li></ul> - nieuporządkowana. jest jeszcze lista definicji ,która rozpoczyna się od <dl></dl>. <dl></dl> coś co będziemy opisywać i <dd></dd>. Jest jednak na to łatwiejszy sposób nie wykorzystujac script,
+head, class !!!
+
+    -->
+
+</html>
+
+lub
+
+<!DOCTYPE html>
+<html>
+    <body>
+        <ol>
+            <li>Coś
+
+                <ol><li>Coś</li>
+                    <ul style="list-style: square;">
+                        <li>Coś</li>
+                        <li>Coś</li>
+                    </ul>
+                <li>Coś</li>
+               </ol>
+
+
+
+
+               <li>Coś
+                   <ul style="list-style: circle ;">
+                       <li>Coś</li>
+                       <li>Coś</li>
+                   </ul>
+
+               </li>
+
+
+
+               <li>Coś</li>
+
+
+            </li>
+
+        </ol>
+
+
+
+
+    </body>
+</html>
+
+Tablica
+<!DOCTYPE html>
+<html>
+    <head>
+     <meta charset="UTF-8">
+     <link rel="stylesheet" href="Tabela na zadanie domowe.css">
+    </head>
+    <body>
+        <table border="7px" width="100%" height="500"> <!-- width to jest szerokosć. height to jest wysokość-->
+             <th class="a" rowspan="3"> <!--rowspan to łączenie kolumn-->
+
+             </th>
+             <th class="b" colspan="5"> <!--colspan to łączenie wierszy-->
+                 Wymagania
+             </th>
+             <tr class="c"> <!--dzięki "class" dodajemy do konkretnego fragmentu kodu pewną stylizację-->
+                 <td>
+                    konieczna<br>
+                    (ocena dopuszczajaca)
+                 </td>
+                 <td>
+                     podstawowa<br> (ocena dopuszczająca)
+                 </td>
+                 <td>
+                     rozszerzona<br> (ocena dobra)
+                 </td>
+                 <td>
+                     dopełniajaca<br> (ocena bardzo dobra)
+                 </td>
+                 <td>
+                     wykraczająca<br> (ocena celujaca)
+                 </td>
+             </tr>
+             <tr>
+                 <td class="d" colspan="5">
+                     Uczeń
+                 </td>
+             </tr>
+             <tr class="e">
+                 <td>
+                     1
+                 </td>
+                 <td>
+                     2
+                 </td>
+                 <td>
+                    3
+                </td>
+                <td>
+                    4
+                </td>
+                <td>
+                    5
+                </td>
+                <td>
+                    6
+                </td>
+             </tr>
+             <tr>
+                 <td class="f" colspan="6">
+
+                 </td>
+             </tr>
+             <tr>
+                 <td rowspan="6">
+                    <img src="koteeeek.jpg" width="100px" height="100%" >
+                 </td>
+                 <td>
+
+                 </td>
+                 <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+             </tr>
+             <tr>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+             </tr>
+             <tr>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+             </tr>
+             <tr>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+             </tr>
+             <tr>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td class="g">
+
+                </td>
+             </tr>
+             <tr>
+                <td class="g">
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+                <td>
+
+                </td>
+             </tr>
+
+
+
+
+
+        </table>
+    </body>
+    <!-- <table> dzięki niemu tworzy się tablice
+         <th> dzięki niemu tworzy się nagłówek (bardziej pogrubiony tekst)
+         <tr> dzięki niemu tworzy się wiersze w ,którym musi znaleźć się <th> lub <td> czyli przeciwienistwo <th> zwykły tekst
+             Tworzymy tablice od lewego górnego rogu do prawego dolnego rogu. (tak jak czytamy)-->
+</html>
+
+
+
+
+<!--
+wymagania odnosnie DOM stawiane przez W3C
+
+1. model obiektu jest jezykowo obojętny
+2. Jądro DOM powinno być w stanie przetwarzać dokumenty: XML, HTML, CSS.
+3. Model obiektu może byc uzywany do wczytania i zapisywania dokumentu.
+4. konwentacja nazewnictwa musi być jednakowa na wszystkich poziomach DOM
+5. Model obiektu nie powinnien narażać aplikacji uzytkownika na błedy związane z bezpieczenistwem , walidacją i prywatnością
+
+pamiętaj o tym ,że jak zaindeksujesz strone to można zerknać co było na niej np: 5 lat temu.
+// dzieki stronie wayback machine
+
+id="cos" może byc jeden raz w przeciwieniestwie do class="cos"
+
+każdy wezeł może miec jednego rodzica ,kilka dzieci i braci itp.
+// to co dasz do diva będzią miały jego dzieci takie jak np:<h1>, <footer>.
+
+
+Dzieckiem będzie każdy obiekt który ma rodzica( to co masz w zeszycie )
+
+selector  //są to rózne właściwosć strony.
+{
+cecha wartość;
+}
+
+
+Żeby opisać id lub class możesz użyc # lub .
+-->
+
+Tworzenie formularzy
+<!--
+    W FORM
+action - musi byÄ zawsze inny plik html
+methot - musi byc zawsze get lub post
+
+
+
+
+RODZAJE INPUT TYPE
+input - pole tekstowe
+text - zwykły widoczny tekst
+password - tekst zastąpiony kropkami
+week - tydzień
+tame - dokładny czas godzina minuta sekunda
+date - data
+url - hiperłacze
+color - kolor
+file - plik który musisz dodać
+tel - telefon
+email - email
+
+
+size - moĹźe wpisaÄ wiÄcej niz podalismy ale przesla nam sie tyle ile podaliĹmy
+get - nagĂłwek zapytania do maĹych formularzy. SposĂłb przekazywania danych pomiedzy kolejnymi odsĹonami dokumentĂłw sieciowych w protokole HTTP.
+value - text ktĂłry pojawi sie w polu tekstowym
+required - wypagane pole do uzupełnienia
+autofocus - tu będzie kursor po uruchomieniu sie strony
+min - minimalna wartość jaką mozna podać
+max - maksymalna wartość jaką mozna podać
+step - co ile ma się powiększać
+label - tekst ktĂłry pokawi sie obok pola tekstowego
+post - nagĹĂłwek zapytania wykorzystywany do duzych formularzy. Metoda przesyĹania danych w sieci. Istnieje w ramach protokoĹu HTTP.
+
+textarea - pole tekstowe w którym można coś wpisać najlepiej uzyć do tego również row="10" col="30" aby można było go dobrowolnie powiększać i pomniejszać
+
+submit - wyslij wykorzystuje się aby można było wysłać formularz
+reset - aby można było usunąć wszystko to co się wpisało
+
+<form action="nazwa pliku ktĂłry jest formularzem np: form.html" value="Wyswietli sie w polu tekstowym" methot="get">
+
+<label>nazwa np: imie <input type="text"></label>
+
+
+
+</form>
+-->
+
+
+
+dzieci
+<!--
+    // last-child
+    // first-child
+    // nth-child - najlepiej uzywac tego ponieważ możemy tak jak w ponizyszm przykładzie wykorzystać jedną klasę i jej przypisać kilka dzieci z odpowiednimi właściwościami
+<style>
+    .s:nth-child(5n + 1) {
+      background-color: #8fae3e;
+    }
+
+    .s:hover:nth-child(5n+1) {
+      background-color: white;
+    }
+    .s:hover:nth-child(5n+2) {
+      background-color: white;
+    }
+    .s:hover:nth-child(5n+3) {
+      background-color: white;
+    }
+    .s:hover:nth-child(5n+4) {
+      background-color: white;
+    }
+    .s:hover:nth-child(5n+5) {
+      background-color: white;
+    }
+
+    .s:nth-child(5n + 2) {
+      background-color: #9dc03e;
+    }
+    .s:nth-child(5n + 3) {
+      background-color: #acd244;
+    }
+    .s:nth-child(5n + 4) {
+      background-color: #b3db47;
+    }
+    .s:nth-child(5n + 5) {
+      background-color: #acd244;
+    }
+  </style>
+  <body>
+    <div class="s">
+      <p>1</p>
+    </div>
+    <div class="s">
+      <p>2</p>
+    </div>
+    <div class="s">
+      <p>3</p>
+    </div>
+    <div class="s">
+      <p>4</p>
+    </div>
+    <div class="s">
+      <p>5</p>
+    </div>
+    <div class="s">
+      <p>6</p>
+    </div>
+    <div class="s">
+      <p>7</p>
+    </div>
+    <div class="s">
+      <p>8</p>
+    </div>
+    <div class="s">
+      <p>9</p>
+    </div>
+    <div class="s">
+      <p>10</p>
+    </div>
+-->
+
+
