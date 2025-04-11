@@ -1,0 +1,332 @@
+MUSISZ ZROBIĆ
+- foreach 
+- this 
+- new 
+- class 
+- continue pętle 
+- break pętle 
+
+INFORMACJE OGÓLNE 
+
+Bibliteli JS 
+- JQUERY
+- Puppeteer - Biblioteka z Noda która kontrolę nad API
+
+FRAMEWORKI 
+- React 
+- Veo 
+- Angular
+- React Native - dla urzadzeń mobilnych 
+- Veo Native - dla uzradzeń mobilnych 
+- Electron 
+- Cypress - sprawdza strone pod katem wyświetlania się informacji dla uzytkownika. Robi testy API
+- Playwright - To samo co Cypress
+
+Silnik Gier 
+- melonJS 
+- Phaser
+- PixiJS
+
+Back-end 
+- Node.JS
+- Express.JS 
+- fastify
+
+Wizualizacja Danych 
+- D3.js 
+
+Machine learning 
+- BrainJS 
+- WebDNN 
+- Keras.js
+
+Robotyka i Automatyka 
+- Johnny-Five
+- Cylon.js
+
+Sztuka 
+- p5.js
+
+Muzyka 
+- SuperCollider
+
+KOMENTARZE 
+
+// COS- jednoliniowy 
+/* COS 
+Wiecej */ - wieloliniowy
+
+DZIAŁANIA NA STRINGACH ("O których mogłeś nie wiedzieć :-| ")
+
+let a = 'tekst tekst \" cytat\" \"cytat\" ';
+document.write(a); // output: tekst tekst " cytat" "cytat";
+let b = "cos cos 'tekst '"; // output: cos cos 'tekst ';
+
+let c = "kuba";
+document.write(c.lenght) // output: 4
+
+
+
+\' - apostrof 
+\" - cudzysłów 
+\\ - backspace
+\n - newline
+\r - nwm jak działa 
+\b - backspace 
+\f - form feed
+
+NADAWANIE NAZWY ZMIENNYM 
+
+1. anglojezyczne słowa 
+2. lowelCamelCase, Snake_Case lub UpperCamelCase
+3. Mozna uzywać znaki dolara.
+4. Zmienna nie może zaczynac się od cyfr
+5. Brak polskich liter 
+
+hosting 
+
+let - zmienna którą możesz używać jako zmienna lokalna i globalna 
+var - zmienna którą możesz uzywać jako zmienna globalna 
+const - zmienna która nie zmienia swojej wartość 
+
+RODZAJE ZMIENNY 
+
+string - napis, słowo. Mozna okreslić za pomocą. "cos" 'cos' `cos`.
+number - liczba. wpisujesz liczbe 
+boolean - true lub false 
+null - wartość pusta  
+undefinited - wartość nieokreślona. Nie zadeklarowana 
+object - object 
+
+WYŚWITLANIE 
+
+console.log()
+document.write()
+alert()
+
+- Wyświetlanie zmiennych, napisów, działania matematyczne.
+
+OPERATORY PORÓWNANIA 
+
+> - większe od czegoś 
+>== - większe bądz równe od czegoś 
+<== - mniejsze bądz równe od czegoś
+< - mnie od czegoś 
+=== - taka sama wartość 
+!== - różne od czegoś
+&& / and - i 
+|| / or  - lub 
+
+ZNAKI MATEMATYCZNE 
+
++ - dodawanie 
+- - odejmowanie 
+* - mnozenie 
+/ - dzielenie 
+** - do potegi np: 2**3 => 2 do potęgi 3 = 8
+
+PRZYPISANIE WARTOŚĆ ZMIENNEJ 
+
+zmienna++ / zmienna = zmienna+1 / zmienna+=1 - +1
+zmienna-- / zmienna = zmienna-1 / zmienna+=1 - -1 
+zmienna*=cyfra / zmienna = zmienna * cyfra 
+zmienna/=cyfra / zmienna = zmienna /cyfra
+
+INKREMENTACJA , DEKREMENTACJA , PREINKREMENTACJA , PREDEKREMENTACJA 
+zmienna++ - inkrementacja 
+zmienna-- - dekrementacja 
+++zmienna - preinkrementacja 
+--zmienna - predekrementacja  
+
+TYPEOF 
+typeof(zmienna) - sprawdza jaki jest rodzaje zmiennej 
+
+WARUNK IF
+
+if(warunek){
+ciało ifa 
+}
+
+Jezeli mamy kilka warunków to 
+
+if(warunek1){
+jakaś możliwość1
+} else if(warunek2){
+jakaś mozliwość2
+} else {
+jakaś możliwiść3
+}
+
+
+
+FOR
+
+let poczatek=1;
+for(let początek=1;koniec;co_ile){
+	co ma robić 
+	co_ile
+}
+// jedynie co musi być w warunku funkcji to koniec. 
+
+
+WHILE
+
+let poczatek=1;
+while(koniec){
+	co_ile
+}
+
+DO WHILE
+
+poczatek
+do{
+co_ile
+}while(koniec);
+// średnik na konicu do while
+
+
+
+FUNKCJE REKURENCYJNA
+
+function(argument){
+ciało funkcji 
+
+return; 
+}
+
+argument - jak uzywasz jakieś zmiennej w funkcji to możesz ją dać do argumentów funkcji. 
+return - Dobry przykład w jaki sposób powinno wykorzystywać returna: 
+        let a=25;
+        let b=85;
+        let c=345;
+function cos(){ 
+    if(a>b && a>c){
+        return a;
+    } else if(b>a && b>c){
+        return b;
+    } else {
+        return c;
+    }
+
+}
+let zmienna = cos(a,b,c); - przypisuje z
+document.write(zmienna); // wyświtli 345
+
+// Drugi sposób 
+
+FUNKCJA ANONIMOWA
+
+        let a=25;
+        let b=85;
+        let c=345;
+var zmienna = function cos(){ 
+    if(a>b && a>c){
+        return a;
+    } else if(b>a && b>c){
+        return b;
+    } else {
+        return c;
+    }
+}
+document.write(zmienna(a,b,c)); // wartość argumentów podanych tutaj są ważniejsze niż np let a = 25;
+// Jak widzisz trochę mniej roboty przy funkcji. Więc jak return to funckja anonimowa
+// Nawiasy klamrowe muszą być
+
+FUNKCJA STRZAŁKOWA 
+
+        let a = 13;
+        let b = 13;
+        let c = 13;
+        let cos2 = (e,f,g) =>{
+
+            return e+f+g;
+        }
+        console.log(cos2(12,12,12)); // wyswietli 12+12+12 
+// Jak masz jeden argumnet to nie musisz mieć nawiasów. Nie musi być też nawiasów klamrowych 
+
+
+FUNKCJE MATEMATYCZNE 
+
+Math.abs(zmienna) - wartość bezwzględna 
+Math.pow(zmienna,a) - potega zmiennej do a 
+Math.min(zmienna1,zmienna2) - najmniejsza z wartość
+Math.max(zmienna1,zmienna2) - najwiekszaz z warotść 
+Math.log(zmienna) - logarytm 
+Math.log2(zmienna) - logarytm o podstawie 2
+Math.log10(zmienna) - loagrytm o podstawie 10 
+
+Trochę tego jest zerknij do dokumentacji ;-)
+
+OBIEKTY 
+- Może być const, let i var przed nazwą zmienną. Najlepiej const bo tak mówią 
+- Żeby wyswietlić obiekt należy skorzystać z console.log(). document write wyswitli // [object Object]
+- Jak chcesz wyświetlić poszczególną wartość zmienne to możesz użyć document.write()
+
+        let cos = {
+            imie: "KUba",
+            NAZWISKO: "Nocoń",
+            wiek: 10,
+            adress : {
+                ulica: "jAKAŚ",
+                MIASTO: "nYDGOSZCZ"
+            }
+		  akcja : function(){
+			console.log("Cześć"); // Wyświetlenie cos.akcja();
+		  }	
+        }
+
+    cos.imie = "Marek";
+    console.log(cos);
+    document.write(cos.adress.MIASTO); // lub console.log()
+	
+
+     // DUPLOKACJA OBIEKTÓW
+    const cos2 = cos;
+    console.log(cos2);
+
+Przykładowe uzycie JSON.stringify() i JSCON.parse()
+
+        const user = {
+            name: "Jean",
+            surname: "Tarrou"
+        }
+        const userInJson = JSON.stringify(user);
+        console.log(userInJson) // {"name":"Jean","surname":"Tarrou"} // string
+        console.log(typeof userInJson)
+        const user2 = JSON.parse(userInJson);
+        console.log(user2); // 
+        console.log(typeof user2); {name: 'Jean', surname: 'Tarrou'} // object 
+// Zamiana objektu na stringa 
+
+TABLICE
+
+let Nazwa_tablicy = new Array();
+let Nazwa_tablicy = []; // lub w nawiasach kwadratowych tak samo jak w proponowanych
+
+length - okresla długości tablicy
+length-1 - wyświetli ostatni element tablicy
+
+let imiona = ['Karol','Ania'];
+
+// Podając indeksy document.write(imiona[0], imiona[1]);
+// wszystko document.write(imiona);
+
+Zagadnienia powiazane z tablicą 
+
+push() - może nam dodac 1 lub wiecej elementów na koniec tablicy
+unshift() - może nam dodac 1 lub wiecej elementów na początek tablicy
+pop() - usuwa z tablicy ostatni element
+shift() - usuwa z tablicy pierwszy element
+slice(od,do) - kopiuje z tablicy i zwraca nową tablice zawierającą kopiowane elementy
+splice(od,ile_wyciagnąć,element_wstawiony)
+
+
+
+
+
+
+
+
+
+
+
