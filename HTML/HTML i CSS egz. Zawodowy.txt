@@ -1,0 +1,814 @@
+HTML
+
+<!DOCTYPE html> </html>
+
+<html lang="pl"> 
+
+<title></title>
+
+<link rel="stylesheet" href="nazwa pliku z rozszeżeniem"> 
+
+
+METATAGI
+
+<meta charset="UTF=8">
+
+<meta name= "autor" content="Autor">
+
+<meta name="description" content="Opis"> 
+
+<meta name="keywords" content="słowa kluczowe"> 
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+
+<meta http-equiv="refresh" content="1">
+
+<meta name="robots" content="">
+all - brak ograniczeń uindeksowania i wyswiatlania storny 
+noindex - nie ma byc wyswietlana w google 
+index - ma być wyświetlana w google  
+nofollow - nie korzystanie z linków na tej stronie. Lub żeby dane linki bedące na twojej promujace inną strone nie były kojarzone z twoją stroną 
+follow - linki promujące inne strony maja kojarzyc sie googllowi z twoją stroną 
+none - odpowiednik nofollow i noindex
+W DOKUMENTACJI JEST JESZCZE KILKA META TAGÓW ROBOTS 
+
+FAVICON - Ikonka na strone
+<head>
+<link href="lokalizacja plik.ico">
+</head>
+
+KOMENTARZ
+
+<!-- -->
+
+
+HEADINGS - ELEMENTY BLOKOWE
+
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+PARAGRAF 
+
+E.Blokowy  E.liniowy      E.liniowy
+<p></p> = <time></time> = <span></span> = <data></data> = <output>
+
+
+HR
+
+<hr>
+
+BR
+MOGA SLUZYC DO TEGO SAMEGO. JEDNAK WBR MOZNA WYKOZYSTAC NP: <p>
+<br> 
+<wbr> 
+
+
+STYLIZACJA TEKSTEM
+
+Każdy z ponizszych elementów blokowych słuzy do czegoś innego według w3school
+E.blokowy     E.liniowy   E.liniowy     E.liniowy       E.liniowy
+<pre></pre> = <kbd></kbd> = <code></code> = <samp></samp> 
+Element Liniowy
+<strong></strong> = <b></b> = <big></big> 
+<small></small>
+<i></i> = <var></var> = <em></em> = <dfn></dfn> = <adress></adress> = <cite></cite> = <ins></ins> = <u></u>
+<sub></sub>
+<sup></sup>
+<del></del>
+<SPAN style="color: kolor podkreslenia"><U><SPAN style="color: kolor tekstu">To jest czarne podkreślenie czerwoną linią</SPAN></U></SPAN>
+<mark></mark> 
+<abbr></abbr>
+	title - użyj title aby po najechaniu na tekst pojawiło się to co napisałeś w title
+<bdo></bdo>
+	dir=""
+		rtl - right to left 
+		ltr - left to right ( TAK JAK CZYTASZ )
+<blockquote></blockquote> - do długich cytatów
+	cite="url" - link do cytatu nie jest wyświetlany 
+<q></q> - do krótkich cytatów. Tekst w tagu jest w cudzyslowiu.
+		cite="url" - link do cytatu nie jest wyświetlany 
+
+
+JĘZYK JAPOŃSKI 
+
+UZYWANIE SPRAWDZ W DOKUMENTACJI 
+<ruby></ruby>
+<rt>
+<rp>
+
+JEZYK ARABSKI 
+<bdi></bdi> - w srodku tagu daje sie arabiekia nazwe 
+
+
+
+
+ZWIJANIE TEKSTU 
+
+<details></details> - obramówka zwijanego tekstu. 
+<summary></summary> - napis który zwija i rozwija tekst 
+Jakikolwiek hedings lub paragraf pod summary
+
+DIALOGI 
+<dialog></dialog>
+	open - dzieki tej właściwość widać dialog 
+
+
+ZDJĘCIA 
+
+<img src="plik" alt="" width="" height>
+<figure></figure> - obramówka która zawiear img i figcaption
+<figcaption></figcaption> - tekst pod zdjęciem
+
+
+MAP, AREA, SHAPE i COORDS
+
+<map></map>
+	name
+
+<area></area>
+	alt 
+	coords (WYMAGANE)
+	hreflang
+	media
+	download
+	referrerpolicy
+	rel
+	target
+	type
+	href (WYMAGANE)
+	shape (WYMAGANE)
+
+<img src="plik.roz" usemap="#workmap">
+
+<map name="workmap">
+<area shape="circle" coords="337,300,44" href="link" alt=""></area>
+</map>
+
+
+
+VIDEO
+
+<video>
+<source src="plik.mp4">
+<track> - słuzy do np: dodania napisów. Sprawdź w dokumentacji. POtrzebny plik.vvt
+</video>
+	src - ścieżka audio = <source>
+	autoplay - automatyczne otwarzanie. Działa tylko z muted. Nie ma loopa
+	controls - użytkownik może sobie ustawic co chce. Jest z loopem 
+	loop - po zakończeniu film bedzie sie powstarzał 
+	muted - całkowicie zciszony film 
+	poster - wstaw obraz jaki ma sie pojawic podczas ładowania sie filmu. Zanim go puscisz 	co ma być w tej ramce w której wyswietla się obraz
+	preload - dzieki tej własciwość możesz ustawić animacje ładawania sie filmu lub nie 
+		auto
+		metadata
+		none
+	height - wyskość
+	width - szerokść
+
+AUDIO
+
+<audio>
+<source src="plik.mp3"></source>
+	media - warunek który musi plik. W oparciu o css
+	src - src dla audio i video 
+	srcset - src dla obrazów 
+	
+</audio>
+	src - ścieżka audio = <source>
+	autoplay - automatyczne otwarzanie. Działa tylko z muted. Nie ma loopa
+	controls - użytkownik może sobie ustawic co chce. Jest z loopem 
+	loop - po zakończeniu film bedzie sie powstarzał 
+	preload - dzieki tej własciwość możesz ustawić animacje ładawania sie filmu lub nie 
+		auto
+		metadata
+		none
+
+
+HIPERŁACZA 
+
+<base> - ?
+	target
+	href
+<a href="link" ></a> bez zdjecia 
+<a href="link" ><img src="zdjecie"></img></a>
+	media - służą do ruznych rzeczy z linkiem sprawdź w dokumentacji 
+	href - link 
+	hreflang - informacja dla botów jakiego jezyka uzywa sie ma zalinkowanej stronie
+	ping - powiadamianie do klikniętego adresu url przez atrybut ping. 
+	referrerpolicy - Atrybut referrerpolicy określa, które informacje o stronie odsyłającej 	ależy wysłać, gdy użytkownik kliknie hiperłącze. Ma kilka wartość. Sprawdź w 	okumentacji.
+	rel - Atrybut rel określa relację między bieżącym dokumentem a połączonym dokumentem.
+	target - Znasz otwiera link w nowym oknie. W tym samym.
+	type - Zbędne. Jak chcesz to zobacz w dokumentacji.
+
+EMAIL 
+
+<a href="mailto:email"></a>
+	 
+	
+	
+
+
+KOTWICE NA STRONIE
+
+<div id="top">Góra</div>
+<a href="#top">Pzrwiń do góra<a/>
+
+LISTY
+
+<li></li> - pomiędzy listami ul lub ol
+<ul></ul>
+<ol></ol>
+<dl></dl> - obramówka do listy poniżej
+<dt></dt> - tytuł 
+<dd></dd> - opis 
+
+LISTA WYBORU
+
+<select></select>
+	autofocus
+	disabled
+	form - atrybut przypisany w select wskazuje jaki formularz jest z nim powiazany w id 
+	multiple - wszystkie elementy beda widoczne 
+	required
+	size - wybierasz ile elementów ma być widoczne 
+<option></option> - w środku select
+
+
+LISTA WYBORU + DOPISYWANIE TEKSTU
+<input list="cos" type="submit" value="wyslij">
+<datalist id="cos"></datalist>
+	<option></option> - jak w zwyklej liscie 
+
+TABLICA 
+
+<table border="1px"></table>
+<caption></caption> - Moze sluzyc jako naglowek do tablicy bez obramowki 
+<colgroup></colgroup> - musi byc elementem potomnym table i byc przed wszystkimi innymi tagami jakie moga BYC uzyte w table. 
+	<col></col> - dzieki temu tagowi mozesz zdefiniowac styl kolumny 
+		span - liczba kolumn 
+! thead tbody i tfoot. pomimo swojego ułozenia w edytorze na stronie bedą się układać tak jak się nazywają najpierw thead, tbody i tfoot
+<thead></thead> = <tbody></tbody> = <tfoot></tfoot> = <tr>
+<td>
+<th> - to samo co td tylko że pogrubione 
+
+FORMULARZE 
+
+<form></form>
+	<action="lokalizacja pliku z rozszeżeniem">
+	<method="get/post">
+<label></label>
+<input>
+	<input type="button">
+	<input type="checkbox">
+	<input type="color">
+	<input type="date">
+	<input type="datetime-local">
+	<input type="email">
+	<input type="file">
+	<input type="hidden">
+	<input type="image">
+	<input type="month">
+	<input type="number">
+	<input type="password">
+	<input type="radio">
+	<input type="range">
+	<input type="reset">
+	<input type="search">
+	<input type="submit">
+	<input type="tel">
+	<input type="text"> (default value)
+	<input type="time">
+	<input type="url">
+	<input type="week">
+		accept <input accept="file_extension|audio/*|video/*|image/*|media_type">
+		checked - zaznaczony 
+		pattern 
+		placeholder - tekst informacyjny
+		readonly - nie mozna modyfikowac
+		disabled - nie mozna modyfikowac. Motyw jak we mgle.
+		alt - dla obrazka jakby sie nie pojawil.
+		src
+		autocomplete <input autocomplete="on/off"> po jednym submicie się aktywuje
+		dirname - ?
+		formaction - <input formaction="plik.php" type="submit"> - wysyłanie danych 				do innego pliku
+		list - uzywany do tworzenia list wielokrotnego wyboru  
+		formenctype - <input formenctype="plik.php" type="submit"> 
+			text/plain - brak kodowania danych 
+			multipart/form-data - wlasciwosc konieczna jezeli uzytkownik przesle plik 				przez formularz
+			application/x-www-form-urlencoded - kodowanie danych 
+
+<textarea></textarea>
+	<textarea maxlength="wartość liczbowa"></textarea> - ilość znaków 
+	<textarea autofocus></textarea>
+	<textarea cols/rows="wartość liczbowa"></textarea>
+	<textarea wrap="soft/hard"></textarea>
+		soft - nie wrapuje. (default value) 
+		hard - wrapuje na bierząco. Liczba cols musi być ustalona.
+	<textarea dirname="plik.dir"> - ?
+
+
+JS - HTML 
+<template></tamplate> - uzywany po to aby wyświetlić coś na stronie później za pomocą js 
+<canvas></canvas> - sluzy do rysowania grafik za pomoca js. Jest przezroczysty wiec bez kodu nic nie pokazuje. 
+<button></button> - przycisk 
+	autofocus
+	disabled 
+	form - dzieki tej wlasciwosc przycisk moze nalezec do formularza pomimo tego ze sie w 	im nie znajduje. <form id="cos"></form> <button form="cos"></button>
+	formaction="url" - formularza do którego dane maja zostac wyslane. dziala na 	type="submit"
+	formenctype - sposob kodowania danych 
+		text/plain - brak kodowania danych 
+		multipart/form-data - wlasciwosc konieczna jezeli uzytkownik przesle plik przez 			formularz
+		application/x-www-form-urlencoded - kodowanie danych (default value)
+	formmethod - metoda wysylania 
+		post 
+		get 
+	formnovalidate - brak kodowania danych 
+	formtarget - Znasz
+	name - Znasz 
+	type 
+		button 
+		reset 
+		submit
+	value
+<object></object> - pokazanie mapy google, run java, 
+	
+	
+
+
+SVG 
+<svg width="" height=""></svg>
+
+Otwieranie pliku 
+<img src="plik z rozszeżeniem svg">
+
+<svg><use href="id svg które mu nadałeś"></use></svg>
+
+STRUKTURA STRONY 
+
+<header>
+
+<nav></nav>
+
+</header>
+
+<main>
+<section>
+
+<article>
+<div></div>
+</article>
+</section>
+</main>
+
+<aside></aside>
+<footer>
+<adress><adress> 
+<footer>
+
+
+CSS 
+
+CSS - Flexbox 
+
+display: flex; - flex na wszystkich dzieciach 
+flex-direction: - Tylko ustawnia swoje dzieci 
+	column
+	column-reverse
+	row (defualt value)
+	row-reverse
+flex-flow: - zastepuje kolejność nie ma znaczenie 
+	flex-direction
+	flex-wrap 
+flex: - zastepuje shrink | grow | basis
+	flex-shrink: - ile razy coś ma się zmniejszać 
+	flex-grow: - ile razy coś ma się zwiększać 
+	flex-basis: - szerokość 
+flex-shrink: - ile razy coś ma się zmniejszać (defualt value:1)
+flex-grow: - ile razy coś ma się zwiększać (defualt value:1)
+flex-basic: - szerokość - flex-direction: row Wysokość - flex-direction:column 	(default value:0)
+flex-wrap:
+	wrap
+	wrap-reverse
+	nowrap (default value)
+	column 
+	column-reverse
+	row
+	row-reverse
+	
+align-content: - ustawianie w pionie. Musi istnieć co najmniej 2 wiersze pozycji
+	stretch - górna krawędz i porówno miejsca 
+	center - center w pionie
+	flex-start - przyklejenie do górnej krawędzi 
+	flex-end - przyklejenie do dolnej krawędzi 
+	space-between - miejsce po równo dla kazdego elemnetu. Przyklejenie do krawędzi  
+	space-around - miejsce po równo dla kazdego elementu. NIe przyklejenie do krawędzi
+	space-evenly - podobne co space-around
+	inherit - po rodzicu 
+	initial - default value
+align-items: - Ustawia elementy pionowo Gora-flex-start Dół-flex-end gdy flex-	direction: row; Ustawia elementy poziomo lewo-flex-start prawo-flex-end gdy 	flex-direction: column Wykorzystuj go na rodzicu aby manipulowac dziećmi.
+	stretch - tyle samo miejsca dla każdego elementu (defualt value)
+	center - center w pionie. Minimalna ilość miejsca dla paddingu
+	flex-start - do górnej krawędzi 
+	flex-end - do dolnej krawędzi 
+	inherit - po rodzicu 
+	initial - default value
+align-self: - Ustawia element pioniowa Gora-flex-start Dół-flex-end gdy flex-	direction: row; Wykorzystuj go na dziecku 
+justify-content: - Ustawia elementy poziomo lewo-flex-start prawa-flex-end 	gdy 	flex-direction: row. Ustawia elementy pionowa góra-flex-start Dół-flex-end 	gdy flex-direction: column
+gap - działa jak w gridzie 
+	
+	
+
+
+CSS - Grid
+
+display: grid; - grid na wszystkich dzieciach 
+gap: wolna przestrzeń miesdzi elementami w gridzie pierwsaz wartość to odstep w pionie druga w poziomie.
+	row-gap:
+	column-gap:
+grid-template: - zastepuje columns i rows 
+	grid-template-columns: ustawiasz ile ma być kolumn np: xpx = jedna kolumna, xpx xpx = 	dwie kolumny itp (px - szerokość kol)
+		repeat(4, 150px) - 4 kolumny po 150px 
+		minmax() - okresla minimalna i maksymalną rozmiar danego elementu.
+	grid-template-rows: - działa tak samo jak grid-template-columns tylko że na wierszach  
+grid-auto-rows: - ustawianie rozmaru wiersza gdyby ta nie była uwzgledniona w template
+grid-auto-columns: - ustawianie rozmaru kolumny gdyby ta nie była uwzgledniona w template 
+grid-template-areas: - dzięki niemu określasz w jaki sposób divy mają być ułozone. 
+	SYNTAX: grid-template-areas: none|itemnames;
+grid-areas - zerknij do dokumentacji w w3school 
+
+CSS - Animacje 
+
+animation: 
+	animation-name - nazwa animacji @keyframes nazwa animacji 
+	animation-duraction - czas trwania animacji 
+	animation-timing-function - czy animacja w jakims momencie ma przyspieszyć czy zwolnić
+		linear - animacja przez cały czas ma takie samo tempo
+		ease - powolny start środek szybki, wolny koniec 
+		ease-in - powolny start 
+		ease-out - powolny koniec 
+		ease-in-out- powlony poczatek i koniec 
+		cubic-bezier - ustawiasz jak ty chcesz 
+	animation-delay - opóźnienie animacji 
+	animation-iteration-count - właściwość okresla ile animacja powinna być otwarzana 
+	animation-fill-mode - właściwość odpowiedzialna za element przed i po aniacji 
+		none - nie wpływa na element przed i po aniacji 
+		forwards - element zachowa wartość ostatniej klatki animacji 
+		backwards - element zachowa wartość pierwszej klatki animacji. Podczas opźnienienia 		zachowa wartość pierwszej klatki
+		both - backwards i forwards
+	animation-play-state - wartość decyduje czy animacja jest zatrzymana czy w trakcie 		trwania.
+		running - aniacja trwa 
+		paused - aniacja zatrzymana. 
+
+
+CSS - A 
+
+accent-color: - działa przy input type="radio, range, checkbox". <progress> kolor pola
+all:
+	unset - usuwa wszystkie własciwość 
+	inherit - zmienia wszystkie właściwość na właściwość rodzica 
+	initial - zmienia wszystkie właściwość dziecka lub rodzica na właściowść początkowe 
+
+
+CSS - B 
+backdrop-filter: - filter zmieniający obraz na rózne sposoby. Działa tylko z elementem background-color.
+	blur() - to poprostu blur
+	brightness() - jasność
+	contrast() - 
+	drop-shadow()
+	grayscale()
+	hue-rotate()
+	invert()
+	opacity()
+	sepia()
+	saturate()
+backface-visibility: - właściwość można wykorzystać kiedy tylnia sciana elementu może być widoczna dla uzytkownika. (Tylnia ściana jest lustrzanym odbiciem przedniej ściany).
+	visible - widoczna tylnia sciana 
+	hidden - niewidoczna tylnia sciana 
+bottom: - jak bardzo jakiś element ma przylegac do dolnej krawedzi 
+box-shadow- ustala cień dla danego elementu 
+	color - kolor box-shadow
+	xpx xpx xpx xpx - ustawienie cienia w pierwsze xpx poziomo drugie xpx w pionie. Trzecie xpx to blur. 4 xpx to spread
+box-sizing: -  ustawiasz w jaki sposób ma powstawać szerokość i wysokść elementu 
+	content-box - Jest to domyślny styl, jak określa go standard CSS. Własności width i 	height są wymierzane zawierając tylko zawartość, ale nie border, margin lub padding.
+	border-box -  Padding nie wpływa na rozmiar elementów na stronie
+break-after - właściwość ta decyduje czy po danym elemencie ma być podział strony.
+	auto - ( default value ) - podział storny po elemencie
+	all - podział strony po polu głównym 
+
+CSS - C 
+clip: - możliwość przycinania danego elementu. Musi być position:absolute.
+	rect: - SYNTAX clip: rect( xpx - 0 , xpx - szerokość , xpx - wysokość , xpx - 0) -> 	Pojawi ci się cały element. Potem zmieniaj wartość 	każdego xpx aby uzyskać to co 	chcesz. 
+clip-path: - lepsza wersja clip. Przeznaczony tylko do obrazów i SVG.
+	circle 
+	ellipse 
+	polygon 
+	inset
+	
+
+CSS - background 
+	background-clip: - określa jak daleko powinien rozciagać się tło obrazu w 		elemencie 
+		content-box - kolor elementu siega do contentu tego elementu.
+		padding-box - kolor elementu siega do paddingu tego elementu. Jeśli padding 			jest ustawiony 
+		border-box - ( default value ) kolor elementu siega do borderu tego elementu
+	background-origin: - - to samo co background-clip tylko że zdjecie 
+		content-box
+		padding-box
+		border-box
+	background-color: - kolor tła 
+		color - to co wpisujesz 
+		transparent - brak koloru (defualt value) = inital 
+		inherit - własciwość rodzica 
+	background-image: - ustawienia zdjęcia/zdjęć tła 
+		url() - ściezka do pliku zdjęcia. 1 zdjęcie to 1 warstwa, 2 zdjecie idzie na 		2 warstwę
+		none - brak zdjęcia (default value)
+		conic-gradient() - kolor tła na podstawie co najmniej 2 kolorów. Kolory są 				oddzielone pionowo.  
+		linear-gradient() - kolor tła na podstawie co najmniej 2 kolorów. Kolory idą 		od góry do dołu.
+			(0deg,kolor,kolor) - góra dół 
+			(90deg,kolor,kolor) - prawo lewo 
+			(jakiekolwiek deg,kolor,kolor)
+		radial-gradient() - kolor tła na podstawie co najmniej 2 kolorów. 1 Kolor w 			środku.
+		SYNTAX = radial-gradient(shape,kolor %,kolor %)
+			shape 
+				ellipse (default value) 
+				circle - koło 
+			size - ? 
+				farthest-cornest (default value)
+				closest-side 
+				closest-corner
+				farthest-side 
+			% - ile ma być danego koloru
+	background-blend-color: - odpowiada za mieszanie się obrazów w backgound-image 
+		Różne właściwość sprawdź w dokumentacji w zalezność od obrazów będą inaczej 			się 	zachowywały 
+	background-repeat - właściwość decydujaca czy background-image background ma sie 	powstarzac zdjęcie  
+		repeat = repeat-x i repeat-y 
+		repeat-x - powtarzanie się obrazu w os x poziomie
+		repeat-y - powtarzanie się obrazu w os y pion 
+		no-reapeat - nie powtarza się 
+		space - pomiedzy zdjęciami jest odstep 
+		round - nie ma odstepu pomiedzy zdjeciami 
+	background-attachment: - odpowiada za ruch obrazem. Działa przy background-image
+		scroll - Obraz tła będzie przewijał się wraz ze stroną. To jest domyślne
+		fixed - Obraz tła nie przewija się wraz ze stroną
+		local - Obraz tła będzie się przewijał wraz z zawartością elementu
+	background-position: - odpowiada za "pozycje obrazu". jakbys chciał gdzieś 		dokładnie ustawić
+		left top
+		left center 
+		left bottom 
+		right top
+		right center 
+		right bottom 
+		px px 
+		%  %
+	background-size: - usawia wielkość background-image w danym elemencie.
+		auto - obraz jest wyswietlany w orginalnej wielkość 
+		contain - ustawia obraz tak aby był w pełni widoczny 
+		cover -  powiekszenie contain jakby contain nie zadziałało 
+		px px - manualne ustawienia wysokość i szerokość obrazu 
+	
+CSS - Border 
+
+border: - zastepuje kolejność nie ma znaczenia 
+	border-style - styl bordera 
+		solid - pełne obramowanie ( default value )
+		dotted - kropkowane obramowanie 
+		dashed - prostokatne obramowanie przypomina dotted 
+		inset - cień na lewej i górnej krawędzi 
+		outset - cień na prawej i dolnej krawędzi 
+		ridge - cień na wewnetrznej stronie krawędzi 
+		groove - cień na zewnętrznej stronie krawędzi 
+		double - podwójna krawędzi
+		none - bez krawędzi 
+		hidden - ukryta 
+	border-width - szerokość bordera 
+	border-color - kolor bordera 
+
+border-top:
+border-right:
+border-left:
+border-bottom: 
+	border-bottom-style
+	border-bottom-width
+	border-bottom-color
+
+border-bottom-left-radios: 
+border-bottom-right-radios:
+border-top-left-radios:
+border-top-right-radios: 
+
+border-collapse: - Działa tylko na tablicach. w Właściwościach <table> 
+	collapse - łaczy dwa bordery w jeden np: podczas gdy tworzysz tablice 
+	separate - ( default value ) nie łaczy dwóch borderów 
+
+border-image: - zastepuje 
+	border-image-sorce - sciezka do obrazu 
+		url - sciezka do zdjecia 
+		none - nie ma zdjecia 
+	border-image-slice 
+		x% round - ustawiasz jak duża cześć obrazka ma zastepywać border 
+		xpx round - ustawiasz jak duża cześć obrazka ma zastepywać border 
+	border-image-width - okresla szerokość zdjecia. określ też szerokość borderu. 
+	border-image-outset - okresla o jaka wielkość borderu wychodzi border-image
+	border-image-repeat - okresla czy obraz granicy powinnien być zaokranglany, rozłozony 	czy rozciagniety. 
+		stretch - prosty
+		reapeat - pofałdowany najbardziej 
+		round - pofałdowany mniej 
+		soace - pofałdowany najmniej 
+border-space: - okresla odstep pomiedzy borderami w poziomie i pionie.
+	x px x px - pierwsza wartość okresla w poziomie druga w pionie 
+
+CSS - C 
+
+
+caret-color - kolor kursora. 
+content - okresla np: czy hiperłacze ma zostac pokazane jako after element, MOzna go 	ykorzystać jako element before / after w paragrafach. Mozna dzięki niemiu liczyc 	agi.
+
+COLUMN PROPERTIES 
+
+column-count - własciowść dzieki której mozesz ustawić kolumny teksu 
+column-gap - odległość kolumn pomiedzy nimi 
+column-rule - zastepuje: 
+	column-rule-width - szerokość tak jakby hr pionowego miedzy kolumnami 
+	column-rule-style - tak jak w borderze solid dotted none itp
+	column-rule-color - kolor 
+column-span - określa ile kolumn powinien obejmować jeden element który zawiera tekst 
+column-width - określa jaka ma być szerokość kolumn 
+columns - zastepuje: 
+	column-width
+	column-count
+
+CSS - E 
+
+empty-cells - definiuje czy pusta kolumna w tablicy ma być widoczna
+	hide - ukryj kolumne 
+	show - pokaż kolumne ( default value )
+
+CSS - I 
+
+image-randering - określa w jaki sposób zdjęcia mają być renderowane. Najlepsza wartość to pixelated
+
+CSS - L 
+
+letter-spacing - odległość liter w słowie
+
+line-height - ustala jaka jest odległość miedzy wierszami tekstu 
+
+list-style - określa styl list. Zastepuje: 
+	list-style-type - listy nienumerowane 
+	list-style-position - określa gdzie maja być 
+	list-style-image - zdjęcie dla list nienumerycznych 
+line-clamp - okreslasz ile lini tekstu ma sie pojawić 
+
+CSS - P 
+
+pointer-events - ustala czy dany element reaguje na kursor 
+	auto - reaguje ( deafult value )
+	none - nie reaguje 
+perspective - dla elementu 3D. Jak bardzo ma byc oddalony od użytkownika. Nie dziła na 	pustym divie i position:absolute.
+perspective-origin - dla elementu 3D. Z jakiej strony uzytkownik patrzy na element. 
+	SYNTAX - perspective-origin: x-axis y-axis
+	x-axis/y-axis 
+		left 
+		center 
+		right 
+		lenght - px , %
+
+CSS - R 
+
+resize - własciwość dzieki której uzytkownik może zmieniać wielkość. Textarea i div.
+	upewnij się że overflow jest ustawione na: scroll, auto lub hidden. 
+	both - horizontal i vertical 
+	horizontal - pionowo 
+	vertical - poziomo 
+	none - nic 
+	initial
+	
+
+
+CSS - M 
+
+mix-bland-mode - filter na zdjecie 
+	
+
+CSS - O 
+
+object-fit - decyduje jak ma się wypozycjonować element img lub video w conteinerze 
+object-positsition - decyduje jak ma się ułozyc element na osi x/y danego elementu 
+outline - zastepuje: 
+	outline-width - szerokość outline 
+	outline-style - style tak jak w border
+	outline-color - kolor outline 
+outline-offset - jak daleko na się znajdować outline od contentu tego elementu 
+overflow - co robić jak nie ma miejsca w elemencie na tekst 
+	scroll - mozna scrollować. Pionowo Poziomo 
+	hidden - pozostała zawartość która wychodzi z elementu ma się nie pokazywać 
+	auto - MOzna scrolować pionowo 
+	visiable - ( deafult value ) widać całą zawartość elementu. ( Klasycznie wychodzi 	z niego  )
+	clip - pozostała zawartość elementu bedzie nie widoczna. Przewijanie 	programistyczne nie pomoże.
+	hidden - pozostała zawarotść elementu bedzie nie widoczna. Przewijanie 	programistyczne nie pomorze. 
+	overflow-wrap - dzieki niemu mozna wrapowac długie słowa w conteinerze. 
+		break-word = anywhere - wrapuje słowo mimo ,że sie nie kończy 
+		normal - nie przytnie długiego słowa. Na w3 dobrze pokazali.
+overflow-x - to samo co overflow tylko ,że na osi x poziomo.
+overflow-y - to samo co overflow tylko ,że na osi y pionowo.
+
+CSS - S
+
+scroll-behavior - ustawia czy kotwice na stronie mają być dynamiczne ( od razu idziesz to id do którego dałeś hreva).
+	auto - dynamiczne 
+	smooth - powoli ( lepsze )
+scroll-snap - sprawdz w dokumentacji css-tricks
+
+CSS - T 
+
+tab-size - okreslasz szerokość tabu. ( default value to: 8 ). tab-size 
+table-layout - okresla w jaki sposób mają być renderowane komórki tablicy 
+	auto -( defualt value ) cały tekst ma wystarczająco miejsca aby nie wychodzić z 	komórki
+	fixed - Duże tablice renderują się zdecydowanie szybciej ale tekst może wychodzić 	z komórki.  
+align-text - ustawia tekst w elemencie poziomo.
+	center
+	left
+	right
+	justify - to co left tylko ,że jak tekst ma wiecej miejsca w elemencie to bardziej 	się rozciagnie 
+align-text-last - To samo co align-text ale zwiazane z ostatnia linijką tekstu. Mogą 	działać wspólnie.
+	
+text-decoration: - zastepuje: ( Wymagane )
+	text-decoration-line - ( Wymagane ) 
+		underline - linia pod tekstem 
+		line-throught - linia przez tekst 
+		overline - linia nad tekstem 
+	text-decoration-color - kolor text-decoration (default value to: czarny)
+	text-decoration-style - 
+		solid ( default value )
+		dotted
+		double
+		dashed
+		wavy
+		initial 
+		inherit
+	text-decoration-thickness - ustalasz jak gruba ma byc linia. Np: px , % 
+text-indent - ustalasz jakie ma byc wcięcię na poczatku tagu przechowywującego tekst. 	Px , % , em , rem
+text-justify- Nie działa mi jak masz checi to poszperaj w niecie jeszcze 
+text-overflow - Nie działa mi jak masz checi to poszperaj w niecie jeszcze 
+text-transform - Wpływa na wielkość liter. 
+	uppercase - każda litera jest dużą 
+	lowercase - każda litera jest mała 
+	capitalize - Każda litera rozpoczynające słowo jest duża reszta jest mała. 
+
+
+
+CSS - U 
+
+user-select - decyduje czy uzytkownik może zaznaczyć tekst. W przeciwieństwie do pointer-events gdzie użytkownik zawsze może zaznaczyć tekst. Z pomocą pointer-events mozna sprawidź aby uzytkownik nie mógł wejść w link. 
+	none - użytkownik nie może zaznaczyć tekstu 
+	text - uzytkownik może zaznaczyc tekst = auto
+	all - zaznaczanie tekstu jest mozliwe za pomoca jednego klikniecia 
+
+CSS - W
+
+white-space - własciwość która decyduje o tym czy tekst w paragafie lub h1 - h6 ma się 	wrapować czy nie. 
+	nowrap - nie wrapuj tekstu 
+	wrap - wrapuj tekst 
+	pre - wrapuje tekst. Sprawdz na w3schools. 
+
+
+word-break - własciwość która decyduje o tym czy tekst w paragafie lub h1 - h6 ma się 	wrapować czy nie. Lepiej działa niż white-space.
+	normal - ( deafult value ) - nie przerwie 
+word-spacing - własciwość która ustawia jak długa ma być spacja. Działa tak samo jak tab-	size 
+	lenght - długośc podana w px itp 
+writing-mode - Możesz ustawić czy tekst ma się pojawiać poziomo czy pionowo
+	vertical-rl - tekst wyświetla się pionowo i przykleja się prawej strony rodzica 
+	vertical-lr - tekst wyswietla się pionowo i przykleja się lewej strony rodzica 
+	horizontal-tb - tak jak widzisz tekst czyli poziomo
+webkit-text-fill-color - liner-gradient tylko że na tekście
+
+CIEKAWOSTKI 	
+
+Jak nie masz ustawionej szerokosć i wysokość na danym elemencie masz border i border-radius to możesz zrobić "kawałek tortu"
+
+
+
+
+
+		
+
+		
+
+				 
+		
+	
+	
+
+
+
+
+
+
+
+
+
